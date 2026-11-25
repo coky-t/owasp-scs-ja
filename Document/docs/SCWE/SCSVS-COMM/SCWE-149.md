@@ -16,7 +16,7 @@ status: new
   [https://cwe.mitre.org/data/definitions/755.html](https://cwe.mitre.org/data/definitions/755.html)
 
 ## 説明
-Sending ETH or tokens to addresses that cannot receive them (e.g., contracts with no `receive`/`fallback`, or that revert on receive) causes the transfer to fail. In push-based distributions (e.g., airdrops, reward payouts), if one recipient cannot receive, the entire transaction reverts—leading to denial of service for all recipients. Pull-based patterns avoid this by letting users claim individually.
+ETH やトークンを、それを受け取ることができないアドレス (例: `receive`/`fallback` を持たないコントラクト、受け取り時にリバートするもの) に送信すると、送金に失敗します。プッシュ型の配布 (例: エアドロップ、報酬の支払い) で、受取人の一人でも受け取ることができない場合、トランザクション全体がリバートし、すべての受取人に対するサービス拒否につながります。プル型のパターンでは、ユーザーが個別に受け取ることにより、これを回避します。
 
 ## 対策
 - Prefer pull-based over push-based distributions.
