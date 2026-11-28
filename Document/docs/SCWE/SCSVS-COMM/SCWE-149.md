@@ -19,8 +19,8 @@ status: new
 ETH やトークンを、それを受け取ることができないアドレス (例: `receive`/`fallback` を持たないコントラクト、受け取り時にリバートするもの) に送信すると、送金に失敗します。プッシュ型の配布 (例: エアドロップ、報酬の支払い) で、受取人の一人でも受け取ることができない場合、トランザクション全体がリバートし、すべての受取人に対するサービス拒否につながります。プル型のパターンでは、ユーザーが個別に受け取ることにより、これを回避します。
 
 ## 対策
-- Prefer pull-based over push-based distributions.
-- If push-based is required, use `try/catch` to skip failing recipients and track failures, or validate recipients (e.g., reject contracts that don't implement a receiver interface).
+- プッシュ型よりもプル型の配布を優先します。
+- プッシュ型が必要とされる場合、`try/catch` を使用して失敗した受取人をスキップしつつ失敗を追跡するか、受取人を検証します (例: レシーバインタフェースを実装していないコントラクトを拒否する)。
 
 ## 事例
 
@@ -38,7 +38,7 @@ contract RewardDistributor {
 }
 ```
 
-### 修正済み (プルベース)
+### 修正済み (プル型)
 ```solidity
 mapping(address => uint256) public pendingRewards;
 
