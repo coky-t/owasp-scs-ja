@@ -16,7 +16,7 @@ status: new
   [https://cwe.mitre.org/data/definitions/754.html](https://cwe.mitre.org/data/definitions/754.html)
 
 ## 説明
-Governance systems that allow proposal execution based solely on vote counts (e.g., "for" > "against") without enforcing a minimum participation threshold (quorum) can execute proposals with negligible community participation. A proposal may "pass" with only a handful of votes if quorum is not checked, allowing a small group or attacker with accumulated tokens to push through changes that lack legitimate community mandate.
+最低参加閾値 (クォーラム) を設けることなく、単に投票数 (例: 「賛成」が「反対」を上回る) のみに基づいて提案を実行できるガバナンスシステムでは、コミュニティの参加がごくわずかでも提案を実行できてしまいます。クォーラムがチェックされない場合、ごくわずかの投票でも提案が「可決」する可能性があり、大量のトークンを持つ小規模のグループや攻撃者が、コミュニティの正当な支持を欠く変更を押し通す恐れがあります。
 
 ## 対策
 - Enforce a minimum quorum (e.g., percentage of total supply or voting power) before allowing execution.
