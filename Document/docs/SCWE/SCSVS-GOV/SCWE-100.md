@@ -19,9 +19,9 @@ status: new
 最低参加閾値 (クォーラム) を設けることなく、単に投票数 (例: 「賛成」が「反対」を上回る) のみに基づいて提案を実行できるガバナンスシステムでは、コミュニティの参加がごくわずかでも提案を実行できてしまいます。クォーラムがチェックされない場合、ごくわずかの投票でも提案が「可決」する可能性があり、大量のトークンを持つ小規模のグループや攻撃者が、コミュニティの正当な支持を欠く変更を押し通す恐れがあります。
 
 ## 対策
-- Enforce a minimum quorum (e.g., percentage of total supply or voting power) before allowing execution.
-- Require both vote majority and quorum to be satisfied; revert execution if quorum is not met.
-- Consider time-weighted or participation-based quorum to prevent last-block manipulation.
+- 実行を許可する前に、最低限のクォーラム (例: 総供給量や投票権の割合) を設けます。
+- 投票の過半数とクォーラムの両方が満たされていることを要求します。クォーラムが満たされない場合は実行を取り消します。
+- 最終ブロック操作を防ぐために、時間加重型や参加状況に基づくクォーラムを検討します。
 
 ## 事例
 
