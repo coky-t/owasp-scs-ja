@@ -16,7 +16,7 @@ status: new
   [https://cwe.mitre.org/data/definitions/367.html](https://cwe.mitre.org/data/definitions/367.html)
 
 ## 説明
-If voting power is measured at execution time without historical snapshots or locking, an attacker can borrow a large balance via flash loan, pass a proposal, and return the loan in the same transaction. Governance decisions then depend on transient liquidity rather than long-term stake.
+過去のスナップショットやロックなしで、投票権が実行時に測定される場合、攻撃者はフラッシュローンを介して多額のバランスを調達し、提案を通し、同じトランザクションでそのローンを返済できます。そして、ガバナンス上の決定は長期的な保有ではなく一時的な流動性によって決まります。
 
 ## 対策
 - Use token balance snapshots at a fixed block for voting power.
