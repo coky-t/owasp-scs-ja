@@ -19,9 +19,9 @@ status: new
 過去のスナップショットやロックなしで、投票権が実行時に測定される場合、攻撃者はフラッシュローンを介して多額のバランスを調達し、提案を通し、同じトランザクションでそのローンを返済できます。そして、ガバナンス上の決定は長期的な保有ではなく一時的な流動性によって決まります。
 
 ## 対策
-- Use token balance snapshots at a fixed block for voting power.
-- Require vote escrow/locking or minimum voting period spanning multiple blocks.
-- Set quorum and proposal thresholds based on historical supply, not instantaneous balances.
+- 投票権には特定のブロックでのトークンバランスのスナップショットを使用します。
+- 投票のエスクロー/ロック、または複数のブロックにまたがる最小投票期間を必須とします。
+- 瞬間的なバランスではなく、過去の供給に基づいてクォーラムや提案の閾値を設定します。
 
 ## 事例
 
