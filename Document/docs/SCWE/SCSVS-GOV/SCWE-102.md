@@ -16,7 +16,7 @@ status: new
   [https://cwe.mitre.org/data/definitions/841.html](https://cwe.mitre.org/data/definitions/841.html)
 
 ## 説明
-Calling external contracts before updating local state breaks the checks-effects-interactions (CEI) pattern. Attackers can reenter or observe stale state to perform double-withdrawals, bypass limits, or corrupt accounting.
+ローカルの状態を更新する前に外部コントラクトを呼び出すと、Checks-Effects-Interactions (CEI) パターンを損ないます。攻撃者は再入したり、古い状態を参照して、二重引き落としの実行、制限のバイパス、会計の不正を行う可能性があります。
 
 ## 対策
 - Perform input validation and state updates before external calls.
