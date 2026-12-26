@@ -19,9 +19,9 @@ status: new
 ローカルの状態を更新する前に外部コントラクトを呼び出すと、Checks-Effects-Interactions (CEI) パターンを損ないます。攻撃者は再入したり、古い状態を参照して、二重引き落としの実行、制限のバイパス、会計の不正を行う可能性があります。
 
 ## 対策
-- Perform input validation and state updates before external calls.
-- Use reentrancy guards on functions that transfer value or call untrusted contracts.
-- Prefer pull-based withdrawals to avoid pushing funds inside complex flows.
+- 外部呼び出しの前に入力バリデーションと状態更新を実行します。
+- 値の転送や信頼できないコントラクトの呼び出しを行う関数には再入ガードを使用します。
+- プルベースの引き落としを優先して、資金を複雑なフローに押し込むことを避けます。
 
 ## 事例
 
